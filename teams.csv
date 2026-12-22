@@ -110,13 +110,13 @@ Miami (OH),MAC,113.8,107.3,70.1,2026-12-22
 Charlotte,American,112.4,106.4,66.3,2026-12-22
 Illinois State,MVC,113.8,108.0,65.1,2026-12-22
 Rhode Island,A-10,113.0,107.4,67.2,2026-12-22
-Montana State,Big Sky,111.3,105.6,66.9,2026-12-22
+Montana State,Big Sky,111.3,105.6,67.7,2026-12-22
 McNeese,Southland,115.5,109.9,67.3,2026-12-22
 Furman,SoCon,113.1,107.8,70.2,2026-12-22
 Washington,Big Ten,113.3,108.1,67.3,2026-12-22
 Richmond,A-10,114.0,108.9,69.3,2026-12-22
 St. Bonaventure,A-10,110.7,105.6,66.0,2026-12-22
-Cal State Fullerton,Big West,110.9,105.9,76.8,2026-12-22
+Cal State Fullerton,Big West,110.9,105.9,76.1,2026-12-22
 Western Michigan,MAC,108.5,103.7,68.6,2026-12-22
 Colorado State,Pac-12,113.2,108.5,69.0,2026-12-22
 UC Irvine,Big West,108.2,103.5,71.2,2026-12-22
@@ -129,7 +129,7 @@ UNLV,Mountain West,109.3,105.6,71.5,2026-12-22
 UT Martin,OVC,109.3,105.6,69.9,2026-12-22
 Clemson,ACC,107.3,103.7,65.1,2026-12-22
 Boston University,Patriot,110.0,106.5,67.0,2026-12-22
-Rice,American,112.4,108.9,70.6,2026-12-22
+Rice,American,112.4,108.9,70.8,2026-12-22
 App State,Sun Belt,107.3,104.0,64.0,2026-12-22
 St. Thomas-Minnesota,Summit,114.5,111.6,67.4,2026-12-22
 Dayton,A-10,110.5,107.6,67.5,2026-12-22
@@ -343,7 +343,7 @@ UAlbany,Am. East,97.1,113.3,69.9,2026-12-22
 Mississippi Valley State,SWAC,97.5,114.0,67.8,2026-12-22
 Central Connecticut,NEC,94.9,111.5,64.2,2026-12-22
 North Carolina Central,MEAC,95.5,112.3,69.5,2026-12-22
-Texas Southern,SWAC,96.9,113.7,74.8,2026-12-22
+Texas Southern,SWAC,96.9,113.7,74.6,2026-12-22
 Cleveland State,Horizon,100.3,117.6,68.5,2026-12-22
 New Haven,NEC,91.8,109.9,66.7,2026-12-22
 Norfolk State,MEAC,98.4,116.6,69.3,2026-12-22
@@ -352,7 +352,7 @@ Robert Morris,Horizon,92.0,110.8,66.5,2026-12-22
 Holy Cross,Patriot,93.6,112.4,71.5,2026-12-22
 Coppin State,MEAC,92.5,111.7,65.8,2026-12-22
 NJIT,Am. East,91.5,111.1,67.9,2026-12-22
-Eastern Illinois,OVC,99.0,118.9,65.4,2026-12-22
+Eastern Illinois,OVC,99.0,118.9,66.1,2026-12-22
 Loyola Maryland,Patriot,93.3,113.3,67.0,2026-12-22
 Alabama State,SWAC,96.4,116.7,67.9,2026-12-22
 Mount St. Mary's,Metro,93.0,114.9,70.0,2026-12-22

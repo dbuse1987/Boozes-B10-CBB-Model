@@ -2098,10 +2098,10 @@ id,start,home,away,neutral,status,home_points,away_points
 376067,2026-12-20T21:00:00.000Z,Harvard,Northern Kentucky,False,final,58,66
 376049,2026-12-20T21:30:00.000Z,Oregon,Portland State,False,final,86,76
 376069,2026-12-20T22:00:00.000Z,Cal State Fullerton,Utah Tech,False,final,96,74
-376070,2026-12-20T23:00:00.000Z,Montana State,North Dakota,False,final,82,55
 376068,2026-12-20T23:00:00.000Z,Florida Atlantic,Colorado State,True,final,74,96
-378267,2026-12-21T00:00:00.000Z,Omaha,Kent State,True,final,56,63
+376070,2026-12-20T23:00:00.000Z,Montana State,North Dakota,False,final,82,55
 376058,2026-12-21T00:00:00.000Z,Arizona State,San Diego,False,final,78,59
+378267,2026-12-21T00:00:00.000Z,Omaha,Kent State,True,final,56,63
 373224,2026-12-21T00:30:00.000Z,Missouri,Illinois,True,final,91,103
 373227,2026-12-21T01:30:00.000Z,Loyola Chicago,Nevada,True,final,86,89
 378268,2026-12-21T02:30:00.000Z,UTEP,Howard,False,final,80,67
@@ -2141,40 +2141,40 @@ id,start,home,away,neutral,status,home_points,away_points
 376076,2026-12-22T00:00:00.000Z,Hofstra,Bucknell,False,final,68,72
 373241,2026-12-22T00:00:00.000Z,Duke,Texas Tech,True,final,68,48
 376082,2026-12-22T00:00:00.000Z,West Virginia,South Carolina State,False,final,89,64
+376108,2026-12-22T00:30:00.000Z,UT Rio Grande Valley,Lamar,False,final,70,72
 376086,2026-12-22T00:30:00.000Z,East Texas A&M,McNeese,False,final,69,78
 376089,2026-12-22T00:30:00.000Z,Northwestern State,SE Louisiana,False,final,81,55
-376108,2026-12-22T00:30:00.000Z,UT Rio Grande Valley,Lamar,False,final,70,72
 378273,2026-12-22T01:00:00.000Z,South Dakota State,Green Bay,False,final,77,76
+376097,2026-12-22T01:00:00.000Z,Austin Peay,Lipscomb,False,final,86,78
 373242,2026-12-22T01:00:00.000Z,Texas,Prairie View A&M,False,final,117,55
 378271,2026-12-22T01:00:00.000Z,Oregon State,New Mexico,True,final,79,83
-376097,2026-12-22T01:00:00.000Z,Austin Peay,Lipscomb,False,final,86,78
 373233,2026-12-22T01:00:00.000Z,North Carolina,The Citadel,False,final,85,54
 376074,2026-12-22T01:00:00.000Z,Texas A&M-Corpus Christi,Stephen F. Austin,False,final,81,78
 373236,2026-12-22T01:00:00.000Z,Kansas State,Lindenwood,False,final,89,62
 376079,2026-12-22T02:00:00.000Z,Illinois State,Belmont,False,final,75,67
 373239,2026-12-22T02:00:00.000Z,Arizona,Northern Illinois,False,final,91,60
 378749,2026-12-22T02:30:00.000Z,UTEP,Kent State,False,final,61,65
-376147,2026-12-22T17:00:00.000Z,William & Mary,Coastal Carolina,False,final,88,80
 373256,2026-12-22T17:00:00.000Z,IU Indianapolis,Charleston Southern,False,final,98,78
+376147,2026-12-22T17:00:00.000Z,William & Mary,Coastal Carolina,False,final,88,80
 376143,2026-12-22T17:00:00.000Z,Tulane,Western Kentucky,True,final,88,93
 376146,2026-12-22T18:00:00.000Z,NC State,Alabama A&M,False,final,88,42
 376125,2026-12-22T18:00:00.000Z,UCF,Towson,False,final,83,48
 376123,2026-12-22T18:00:00.000Z,Kentucky,Sacred Heart,False,final,91,66
 376118,2026-12-22T18:00:00.000Z,New Hampshire,Fairfield,False,final,66,70
+376153,2026-12-22T19:00:00.000Z,Rice,Texas Southern,False,final,79,83
 376148,2026-12-22T19:00:00.000Z,Clemson,Colgate,False,final,72,61
-376153,2026-12-22T19:00:00.000Z,Rice,Texas Southern,False,in_progress,0,0
 376152,2026-12-22T19:00:00.000Z,Davidson,UT Martin,False,final,98,79
 376130,2026-12-22T20:00:00.000Z,Louisiana Tech,Jackson State,False,in_progress,0,0
-376156,2026-12-22T20:00:00.000Z,James Madison,Coppin State,False,in_progress,0,0
 373262,2026-12-22T20:00:00.000Z,Colorado,North Dakota,False,in_progress,0,0
+376156,2026-12-22T20:00:00.000Z,James Madison,Coppin State,False,in_progress,0,0
 373269,2026-12-22T21:00:00.000Z,Brown,Stony Brook,False,in_progress,0,0
-373264,2026-12-22T21:00:00.000Z,Syracuse,Binghamton,False,in_progress,0,0
 378281,2026-12-22T21:00:00.000Z,Ole Miss,Southern Miss,True,in_progress,0,0
 376158,2026-12-22T21:00:00.000Z,San Diego,Cal State Bakersfield,False,in_progress,0,0
-376114,2026-12-22T21:00:00.000Z,Liberty,Maryland Eastern Shore,False,in_progress,0,0
 373247,2026-12-22T21:00:00.000Z,Ohio State,Mississippi Valley State,False,in_progress,0,0
-373263,2026-12-22T21:00:00.000Z,Wake Forest,Presbyterian,False,in_progress,0,0
+376114,2026-12-22T21:00:00.000Z,Liberty,Maryland Eastern Shore,False,in_progress,0,0
+373264,2026-12-22T21:00:00.000Z,Syracuse,Binghamton,False,in_progress,0,0
 376121,2026-12-22T21:00:00.000Z,South Carolina,North Carolina Central,False,in_progress,0,0
+373263,2026-12-22T21:00:00.000Z,Wake Forest,Presbyterian,False,in_progress,0,0
 376112,2026-12-22T21:00:00.000Z,UCLA,UC Riverside,False,in_progress,0,0
 376159,2026-12-22T22:00:00.000Z,Long Beach State,Portland,False,scheduled,0,0
 376128,2026-12-22T23:00:00.000Z,Charlotte,North Carolina A&T,False,scheduled,0,0
