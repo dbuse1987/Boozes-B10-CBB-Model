@@ -10,11 +10,11 @@ Miami,ACC,120.8,92.8,72.3,2026-12-22
 Kansas,Big 12,121.1,93.6,71.8,2026-12-22
 Indiana,Big Ten,125.6,98.2,67.0,2026-12-22
 West Virginia,Big 12,124.1,96.9,64.9,2026-12-22
-Marquette,Big East,118.2,91.3,66.1,2026-12-22
 Arizona,Big 12,123.6,96.7,72.7,2026-12-22
+Marquette,Big East,118.2,91.3,66.1,2026-12-22
+Ole Miss,SEC,118.9,92.1,69.5,2026-12-22
 Virginia,ACC,121.1,94.4,69.0,2026-12-22
 Nebraska,Big Ten,123.5,96.8,69.4,2026-12-22
-Ole Miss,SEC,118.8,92.1,69.5,2026-12-22
 USC,Big Ten,118.2,92.4,70.8,2026-12-22
 LSU,SEC,122.4,97.1,71.2,2026-12-22
 Florida,SEC,125.6,100.5,66.2,2026-12-22
@@ -22,79 +22,79 @@ UConn,Big East,120.5,96.5,67.3,2026-12-22
 St. John's,Big East,119.2,95.6,72.8,2026-12-22
 Texas Tech,Big 12,111.2,87.6,66.6,2026-12-22
 BYU,Big 12,120.7,98.4,72.6,2026-12-22
-Iowa State,Big 12,110.8,89.1,68.3,2026-12-22
+Iowa State,Big 12,110.8,89.0,68.3,2026-12-22
 Gonzaga,Pac-12,118.6,97.4,71.2,2026-12-22
 Oklahoma State,Big 12,120.3,99.0,72.0,2026-12-22
 Auburn,SEC,117.9,97.1,67.6,2026-12-22
-Syracuse,ACC,118.7,98.9,68.4,2026-12-22
-Texas A&M,SEC,118.0,98.1,77.4,2026-12-22
-Cincinnati,Big 12,116.9,97.3,67.3,2026-12-22
+Texas A&M,SEC,118.0,98.2,77.4,2026-12-22
+Syracuse,ACC,118.7,98.8,68.4,2026-12-22
+Cincinnati,Big 12,116.8,97.3,67.3,2026-12-22
 Michigan State,Big Ten,117.6,98.3,68.0,2026-12-22
 Iowa,Big Ten,120.4,101.3,56.8,2026-12-22
 San Diego State,Pac-12,118.7,99.9,69.4,2026-12-22
 Minnesota,Big Ten,118.0,99.5,66.2,2026-12-22
-Baylor,Big 12,115.8,97.3,70.5,2026-12-22
 TCU,Big 12,118.7,100.3,70.1,2026-12-22
+Baylor,Big 12,115.8,97.3,70.5,2026-12-22
+NC State,ACC,122.9,104.7,65.1,2026-12-22
 Pittsburgh,ACC,114.8,96.8,69.5,2026-12-22
-Mississippi State,SEC,116.7,99.3,69.2,2026-12-22
-Murray State,MVC,115.9,98.8,73.9,2026-12-22
-Tennessee,SEC,112.8,95.8,66.1,2026-12-22
-George Washington,A-10,115.1,98.8,68.0,2026-12-22
-Kentucky,SEC,118.2,102.1,67.0,2026-12-22
-NC State,ACC,122.3,106.3,65.1,2026-12-22
-DePaul,Big East,111.8,95.9,66.3,2026-12-22
+Mississippi State,SEC,116.6,99.4,69.2,2026-12-22
+Murray State,MVC,116.0,98.8,73.9,2026-12-22
+Tennessee,SEC,112.9,95.8,66.1,2026-12-22
+George Washington,A-10,115.2,98.8,68.0,2026-12-22
+Kentucky,SEC,118.1,102.0,67.0,2026-12-22
+Seton Hall,Big East,108.2,92.3,67.2,2026-12-22
 Wake Forest,ACC,120.7,104.8,68.6,2026-12-22
-Seton Hall,Big East,108.0,92.4,67.2,2026-12-22
 Virginia Tech,ACC,116.6,101.0,61.4,2026-12-22
+DePaul,Big East,111.7,96.0,66.3,2026-12-22
 Alabama,SEC,120.9,105.3,75.5,2026-12-22
-Louisville,ACC,117.2,101.7,69.0,2026-12-22
 Creighton,Big East,116.3,100.8,71.4,2026-12-22
+Louisville,ACC,117.2,101.7,69.0,2026-12-22
 Ohio State,Big Ten,121.3,106.1,69.6,2026-12-22
 Arkansas,SEC,117.3,102.3,69.0,2026-12-22
 Notre Dame,ACC,119.9,105.2,67.5,2026-12-22
 Saint Mary's,WCC,122.4,107.7,68.0,2026-12-22
-SMU,ACC,115.8,101.4,70.5,2026-12-22
-Missouri,SEC,117.2,102.8,69.7,2026-12-22
+Missouri,SEC,117.1,102.8,69.7,2026-12-22
+SMU,ACC,115.8,101.5,70.5,2026-12-22
 Rutgers,Big Ten,118.6,104.5,68.4,2026-12-22
 Tennessee Tech,SoCon,121.7,107.6,77.4,2026-12-22
 Purdue,Big Ten,119.6,105.4,62.3,2026-12-22
 Grand Canyon,Mountain West,116.4,102.3,72.2,2026-12-22
 Texas State,Pac-12,116.7,103.1,66.7,2026-12-22
-VCU,A-10,118.4,104.6,66.9,2026-12-22
+VCU,A-10,118.3,104.6,66.9,2026-12-22
 UC Santa Barbara,Big West,114.3,100.8,66.9,2026-12-22
 Florida State,ACC,118.6,105.2,71.7,2026-12-22
 Memphis,American,115.5,102.4,66.6,2026-12-22
-Georgia,SEC,114.9,101.8,69.0,2026-12-22
+Georgia,SEC,114.8,101.9,69.0,2026-12-22
 Michigan,Big Ten,117.2,104.3,74.2,2026-12-22
-Wichita State,American,115.7,102.7,70.3,2026-12-22
+Wichita State,American,115.7,102.8,70.3,2026-12-22
 Arizona State,Big 12,115.4,102.5,65.5,2026-12-22
 New Mexico,Mountain West,116.8,104.1,70.8,2026-12-22
-Xavier,Big East,110.8,98.4,73.8,2026-12-22
 Wyoming,Mountain West,114.9,102.5,66.0,2026-12-22
-California,ACC,115.7,103.4,69.0,2026-12-22
+Xavier,Big East,110.7,98.4,73.8,2026-12-22
 Saint Louis,A-10,117.7,105.3,72.2,2026-12-22
-Oregon State,Pac-12,119.8,107.6,71.9,2026-12-22
+California,ACC,115.7,103.4,69.0,2026-12-22
 Butler,Big East,115.4,103.2,70.5,2026-12-22
+Oregon State,Pac-12,119.8,107.6,71.9,2026-12-22
+North Carolina,ACC,113.1,100.9,71.3,2026-12-22
 Providence,Big East,107.9,95.7,69.1,2026-12-22
-North Carolina,ACC,113.0,101.0,71.3,2026-12-22
 Boise State,Pac-12,116.2,104.3,74.6,2026-12-22
 Nevada,Mountain West,113.7,101.9,70.3,2026-12-22
 Boston College,ACC,115.6,103.9,62.4,2026-12-22
 High Point,Big South,111.3,99.8,70.6,2026-12-22
-South Carolina,SEC,112.0,100.7,65.0,2026-12-22
+South Carolina,SEC,112.1,100.6,65.0,2026-12-22
 Seattle U,WCC,107.9,96.6,69.8,2026-12-22
 UCF,Big 12,117.9,107.0,68.4,2026-12-22
-Davidson,A-10,108.3,97.6,65.5,2026-12-22
-Tulsa,American,111.9,101.1,67.8,2026-12-22
 Wisconsin,Big Ten,110.1,99.3,67.0,2026-12-22
+Davidson,A-10,108.3,97.6,65.7,2026-12-22
+Tulsa,American,111.9,101.1,67.8,2026-12-22
 Oregon,Big Ten,118.1,107.7,70.2,2026-12-22
 Oklahoma,SEC,111.4,100.9,65.9,2026-12-22
 Villanova,Big East,109.6,99.5,68.8,2026-12-22
 Wright State,Horizon,115.9,106.4,68.2,2026-12-22
 Colorado,Big 12,113.7,104.3,67.2,2026-12-22
-George Mason,A-10,108.7,99.9,65.9,2026-12-22
-James Madison,Sun Belt,113.9,105.1,67.4,2026-12-22
 Western Kentucky,CUSA,112.1,103.4,72.6,2026-12-22
+James Madison,Sun Belt,113.9,105.1,67.4,2026-12-22
+George Mason,A-10,108.7,99.9,65.9,2026-12-22
 Maryland,Big Ten,113.0,104.4,68.5,2026-12-22
 Sam Houston,CUSA,110.3,102.3,72.5,2026-12-22
 Old Dominion,Sun Belt,112.2,104.2,64.0,2026-12-22
@@ -104,18 +104,18 @@ Loyola Chicago,A-10,106.3,98.9,69.3,2026-12-22
 Akron,MAC,109.4,102.2,68.8,2026-12-22
 South Florida,American,116.0,109.0,71.8,2026-12-22
 Penn State,Big Ten,112.8,106.1,69.2,2026-12-22
+Georgetown,Big East,118.1,111.5,69.0,2026-12-22
 Stanford,ACC,108.6,102.1,66.3,2026-12-22
-Georgetown,Big East,118.1,111.6,69.0,2026-12-22
 Miami (OH),MAC,113.8,107.3,70.1,2026-12-22
 Charlotte,American,112.4,106.4,66.3,2026-12-22
 Illinois State,MVC,113.8,108.0,65.1,2026-12-22
 Rhode Island,A-10,113.0,107.4,67.2,2026-12-22
 Montana State,Big Sky,111.3,105.6,66.9,2026-12-22
 McNeese,Southland,115.5,109.9,67.3,2026-12-22
-Furman,SoCon,113.1,107.9,70.2,2026-12-22
-Washington,Big Ten,113.3,108.2,67.3,2026-12-22
-St. Bonaventure,A-10,110.7,105.6,66.0,2026-12-22
+Furman,SoCon,113.1,107.8,70.2,2026-12-22
+Washington,Big Ten,113.3,108.1,67.3,2026-12-22
 Richmond,A-10,114.0,108.9,69.3,2026-12-22
+St. Bonaventure,A-10,110.7,105.6,66.0,2026-12-22
 Cal State Fullerton,Big West,110.9,105.9,76.8,2026-12-22
 Western Michigan,MAC,108.5,103.7,68.6,2026-12-22
 Colorado State,Pac-12,113.2,108.5,69.0,2026-12-22
@@ -124,229 +124,229 @@ San Diego,WCC,110.7,106.2,66.2,2026-12-22
 Stony Brook,CAA,110.3,106.1,64.8,2026-12-22
 Northern Illinois,Horizon,115.2,111.1,63.7,2026-12-22
 Saint Joseph's,A-10,104.3,100.6,70.6,2026-12-22
-UT Martin,OVC,109.3,105.6,70.0,2026-12-22
-UNLV,Mountain West,109.3,105.6,71.5,2026-12-22
 Central Arkansas,UAC,109.8,106.1,72.1,2026-12-22
+UNLV,Mountain West,109.3,105.6,71.5,2026-12-22
+UT Martin,OVC,109.3,105.6,69.9,2026-12-22
 Clemson,ACC,107.3,103.7,65.1,2026-12-22
-Rice,American,112.4,108.9,70.6,2026-12-22
 Boston University,Patriot,110.0,106.5,67.0,2026-12-22
+Rice,American,112.4,108.9,70.6,2026-12-22
 App State,Sun Belt,107.3,104.0,64.0,2026-12-22
-Dayton,A-10,110.5,107.6,67.5,2026-12-22
 St. Thomas-Minnesota,Summit,114.5,111.6,67.4,2026-12-22
+Dayton,A-10,110.5,107.6,67.5,2026-12-22
 Kennesaw State,CUSA,104.0,101.2,76.3,2026-12-22
 Fordham,A-10,109.8,107.0,67.8,2026-12-22
 Marshall,Sun Belt,105.3,102.6,72.8,2026-12-22
+Houston Christian,Southland,114.1,111.5,69.4,2026-12-22
 Pepperdine,WCC,112.4,109.8,69.4,2026-12-22
 Delaware,CUSA,107.4,104.9,67.9,2026-12-22
-Houston Christian,Southland,114.1,111.5,69.4,2026-12-22
 Liberty,CUSA,115.0,112.5,66.3,2026-12-22
-Siena,Metro,114.9,112.5,76.3,2026-12-22
+Siena,Metro,114.9,112.4,76.3,2026-12-22
 Arkansas State,Sun Belt,110.2,107.9,76.2,2026-12-22
-Tennessee State,OVC,103.0,100.6,77.3,2026-12-22
 Portland State,Big Sky,109.0,106.9,73.5,2026-12-22
 Kansas State,Big 12,108.0,105.8,72.0,2026-12-22
+Tennessee State,OVC,102.9,100.8,77.3,2026-12-22
 South Dakota State,Summit,112.1,110.2,58.6,2026-12-22
-William & Mary,CAA,112.0,110.3,73.9,2026-12-22
 Towson,CAA,101.7,100.0,67.9,2026-12-22
-Kent State,MAC,106.0,104.4,68.9,2026-12-22
+William & Mary,CAA,112.0,110.3,73.9,2026-12-22
 Lamar,Southland,110.8,109.2,76.3,2026-12-22
+Kent State,MAC,106.0,104.5,68.9,2026-12-22
 Princeton,Ivy,106.8,105.4,67.2,2026-12-22
-Southern Illinois,MVC,112.1,110.7,68.9,2026-12-22
-Stephen F. Austin,Southland,110.5,109.3,69.5,2026-12-22
 Cal State Bakersfield,Big West,104.9,103.6,72.9,2026-12-22
+Stephen F. Austin,Southland,110.5,109.3,69.5,2026-12-22
+Southern Illinois,MVC,112.1,110.7,68.9,2026-12-22
 UIC,MVC,107.4,106.2,66.5,2026-12-22
 Colgate,Patriot,106.9,105.7,65.3,2026-12-22
+Campbell,CAA,114.3,113.4,66.1,2026-12-22
 Pennsylvania,Ivy,109.8,109.0,72.3,2026-12-22
-Campbell,CAA,114.1,113.5,66.1,2026-12-22
 Bethune-Cookman,SWAC,107.9,107.2,69.2,2026-12-22
+Valparaiso,MVC,106.9,106.5,69.6,2026-12-22
 Ohio,MAC,110.7,110.4,65.0,2026-12-22
-Valparaiso,MVC,106.9,106.6,69.6,2026-12-22
-Pacific,WCC,106.1,105.8,65.4,2026-12-22
-Cornell,Ivy,109.1,109.2,72.9,2026-12-22
+Pacific,WCC,106.0,105.8,65.4,2026-12-22
 Columbia,Ivy,110.2,110.1,67.5,2026-12-22
+Cornell,Ivy,109.1,109.1,72.9,2026-12-22
 San Francisco,WCC,102.9,103.0,66.5,2026-12-22
 UTEP,Mountain West,106.9,107.0,67.1,2026-12-22
 Eastern Michigan,MAC,103.8,104.1,66.3,2026-12-22
 Belmont,MVC,105.7,106.1,66.5,2026-12-22
+Bowling Green,MAC,114.7,115.3,68.5,2026-12-22
 Texas A&M-Corpus Christi,Southland,105.9,106.5,70.2,2026-12-22
-Bowling Green,MAC,114.7,115.3,67.6,2026-12-22
 American University,Patriot,109.6,110.4,65.6,2026-12-22
-Washington State,Pac-12,108.3,109.2,69.3,2026-12-22
-North Texas,American,102.5,103.5,68.2,2026-12-22
-Florida International,CUSA,107.7,109.1,75.9,2026-12-22
-Northern Arizona,Big Sky,113.8,115.2,66.9,2026-12-22
-Louisiana Tech,Sun Belt,100.4,101.8,65.1,2026-12-22
+Washington State,Pac-12,108.4,109.2,69.3,2026-12-22
+North Texas,American,102.5,103.5,69.0,2026-12-22
 Massachusetts,MAC,99.6,101.0,70.3,2026-12-22
+Louisiana Tech,Sun Belt,100.4,101.8,65.1,2026-12-22
+Northern Arizona,Big Sky,113.8,115.2,66.9,2026-12-22
+Florida International,CUSA,107.7,109.2,75.9,2026-12-22
 Georgia State,Sun Belt,110.4,111.9,68.2,2026-12-22
 Northwestern,Big Ten,106.3,107.8,65.7,2026-12-22
 Temple,American,111.8,113.4,67.8,2026-12-22
-Middle Tennessee,CUSA,107.5,109.1,69.0,2026-12-22
 Queens University,ASUN,114.3,115.9,72.3,2026-12-22
-East Tennessee State,SoCon,106.5,108.3,68.0,2026-12-22
+East Tennessee State,SoCon,106.6,108.2,68.0,2026-12-22
+Middle Tennessee,CUSA,107.5,109.1,69.0,2026-12-22
 Evansville,MVC,107.8,109.7,69.0,2026-12-22
 San José State,Mountain West,109.7,111.7,68.8,2026-12-22
+Elon,CAA,107.0,109.1,68.0,2026-12-22
+Charleston,CAA,110.5,112.6,74.4,2026-12-22
 Mercer,SoCon,107.0,109.1,72.8,2026-12-22
 Buffalo,MAC,106.9,109.0,69.1,2026-12-22
-Charleston,CAA,110.5,112.6,74.4,2026-12-22
 Florida Gulf Coast,ASUN,110.0,112.3,68.8,2026-12-22
-Elon,CAA,106.9,109.1,68.0,2026-12-22
 Northwestern State,Southland,104.7,107.1,66.5,2026-12-22
+Cal State Northridge,Big West,105.7,108.3,77.7,2026-12-22
 Drake,MVC,107.0,109.5,66.5,2026-12-22
-Cal State Northridge,Big West,105.7,108.4,77.7,2026-12-22
-Hawai'i,Mountain West,101.7,104.3,69.1,2026-12-22
 Denver,WCC,108.9,111.6,65.0,2026-12-22
+Hawai'i,Mountain West,101.7,104.3,69.1,2026-12-22
 Northeastern,CAA,110.3,113.1,68.2,2026-12-22
-Chattanooga,SoCon,109.0,112.0,70.1,2026-12-22
 Florida Atlantic,American,111.2,114.2,70.4,2026-12-22
 Idaho,Big Sky,110.1,113.2,69.4,2026-12-22
-Toledo,MAC,105.0,108.2,71.0,2026-12-22
+Chattanooga,SoCon,108.9,112.2,70.1,2026-12-22
+Duquesne,A-10,107.7,111.1,64.7,2026-12-22
 Oral Roberts,Summit,108.2,111.6,67.7,2026-12-22
-Duquesne,A-10,107.8,111.1,64.7,2026-12-22
+Toledo,MAC,105.0,108.2,71.0,2026-12-22
 Yale,Ivy,103.3,106.8,66.0,2026-12-22
 Utah Valley,Big West,103.8,107.5,73.1,2026-12-22
 Green Bay,Horizon,106.6,110.3,67.3,2026-12-22
-Longwood,Big South,110.2,114.1,72.2,2026-12-22
-Georgia Tech,ACC,107.3,111.1,73.3,2026-12-22
+Longwood,Big South,110.2,114.0,72.2,2026-12-22
+Georgia Tech,ACC,107.2,111.1,73.3,2026-12-22
 Merrimack,Metro,104.5,108.7,61.5,2026-12-22
 Dartmouth,Ivy,109.1,113.4,68.7,2026-12-22
-New Mexico State,CUSA,101.6,106.0,63.3,2026-12-22
 UMass Lowell,Am. East,103.1,107.6,67.8,2026-12-22
-Tulane,American,106.6,111.2,69.7,2026-12-22
+New Mexico State,CUSA,101.6,106.0,63.3,2026-12-22
 Samford,SoCon,108.5,113.1,70.0,2026-12-22
+Tulane,American,106.6,111.2,69.7,2026-12-22
+Presbyterian,Big South,107.6,112.3,69.2,2026-12-22
 Drexel,CAA,102.9,107.7,67.5,2026-12-22
 UT Rio Grande Valley,Southland,104.7,109.7,67.7,2026-12-22
-Presbyterian,Big South,107.5,112.4,69.2,2026-12-22
 Cal Poly,Big West,107.3,112.2,72.5,2026-12-22
+Abilene Christian,UAC,107.9,113.0,68.5,2026-12-22
 Howard,MEAC,101.1,106.2,69.6,2026-12-22
 North Florida,ASUN,104.2,109.3,76.5,2026-12-22
-Abilene Christian,UAC,107.9,113.0,68.5,2026-12-22
 UC Davis,Mountain West,101.3,106.5,69.8,2026-12-22
-Radford,Big South,102.1,107.5,68.4,2026-12-22
 Bellarmine,ASUN,108.5,113.9,64.2,2026-12-22
 IU Indianapolis,Horizon,107.6,113.0,72.5,2026-12-22
-Loyola Marymount,WCC,103.8,109.3,68.3,2026-12-22
+Radford,Big South,102.1,107.5,68.4,2026-12-22
 Coastal Carolina,Sun Belt,101.7,107.2,70.3,2026-12-22
+Loyola Marymount,WCC,103.8,109.3,68.3,2026-12-22
 Utah,Big 12,102.8,108.5,67.1,2026-12-22
 Youngstown State,Horizon,103.5,109.1,72.4,2026-12-22
 North Carolina A&T,CAA,103.6,109.4,62.8,2026-12-22
 Vermont,Am. East,112.2,118.0,62.2,2026-12-22
-Western Carolina,SoCon,104.7,110.9,69.3,2026-12-22
+Western Carolina,SoCon,104.6,110.9,69.3,2026-12-22
 UAB,American,107.6,113.9,69.1,2026-12-22
 Kansas City,Summit,106.9,113.4,66.8,2026-12-22
 Long Beach State,Big West,109.5,116.1,65.6,2026-12-22
 Charleston Southern,Big South,102.7,109.3,71.7,2026-12-22
-Grambling,SWAC,104.4,111.2,70.0,2026-12-22
-Utah Tech,Big Sky,108.3,115.1,72.3,2026-12-22
-South Dakota,Summit,106.1,112.9,68.6,2026-12-22
-Jacksonville State,CUSA,108.1,114.9,64.8,2026-12-22
 Tarleton State,UAC,102.5,109.3,70.1,2026-12-22
-Sacramento State,Big West,100.5,107.5,75.9,2026-12-22
-Eastern Washington,Big Sky,102.8,109.8,73.2,2026-12-22
+Jacksonville State,CUSA,108.1,114.9,64.8,2026-12-22
+South Dakota,Summit,106.1,112.9,68.6,2026-12-22
+Utah Tech,Big Sky,108.3,115.1,72.3,2026-12-22
+Grambling,SWAC,104.4,111.2,70.0,2026-12-22
 Portland,WCC,101.9,108.9,73.0,2026-12-22
-VMI,SoCon,102.3,109.5,70.7,2026-12-22
+Eastern Washington,Big Sky,102.8,109.8,73.2,2026-12-22
+Sacramento State,Big West,100.5,107.5,75.9,2026-12-22
+VMI,SoCon,102.3,109.4,70.7,2026-12-22
 UT Arlington,UAC,107.2,114.4,73.7,2026-12-22
 Iona,Metro,99.3,106.7,64.7,2026-12-22
+UNC Greensboro,SoCon,106.2,113.7,67.3,2026-12-22
 UC Riverside,Big West,100.1,107.6,72.9,2026-12-22
 Lafayette,Patriot,102.7,110.3,64.1,2026-12-22
 Hofstra,CAA,103.7,111.4,63.1,2026-12-22
-UNC Greensboro,SoCon,106.0,113.8,67.3,2026-12-22
-Wofford,SoCon,108.7,116.5,71.3,2026-12-22
 Fairfield,Metro,101.5,109.3,67.1,2026-12-22
 Little Rock,UAC,111.3,119.1,68.5,2026-12-22
-Central Michigan,MAC,105.9,113.9,71.0,2026-12-22
+Wofford,SoCon,108.7,116.5,71.3,2026-12-22
+Central Michigan,MAC,105.8,113.9,71.0,2026-12-22
 Milwaukee,Horizon,106.2,114.4,68.4,2026-12-22
 Austin Peay,UAC,99.8,108.1,66.5,2026-12-22
 Air Force,Mountain West,108.7,117.0,76.7,2026-12-22
-Montana,Big Sky,100.1,108.5,66.0,2026-12-22
 North Dakota,Summit,103.5,111.9,71.1,2026-12-22
+Montana,Big Sky,100.1,108.5,66.0,2026-12-22
 Northern Iowa,MVC,106.9,115.5,69.8,2026-12-22
-Louisiana,Sun Belt,96.9,105.7,64.4,2026-12-22
 SIU Edwardsville,OVC,96.1,104.9,68.1,2026-12-22
+Louisiana,Sun Belt,96.9,105.7,64.4,2026-12-22
 La Salle,A-10,106.9,115.8,68.1,2026-12-22
 Binghamton,Am. East,103.6,112.6,65.7,2026-12-22
 Georgia Southern,Sun Belt,102.9,112.0,73.1,2026-12-22
-Monmouth,CAA,96.9,106.1,69.6,2026-12-22
-Fairleigh Dickinson,NEC,103.1,112.3,68.0,2026-12-22
 Bryant,Am. East,99.4,108.6,66.2,2026-12-22
+Fairleigh Dickinson,NEC,103.1,112.3,68.0,2026-12-22
+Monmouth,CAA,96.9,106.1,69.6,2026-12-22
 Harvard,Ivy,100.1,109.5,63.7,2026-12-22
-Southern Indiana,OVC,100.0,109.5,69.8,2026-12-22
 North Dakota State,Summit,112.0,121.5,68.2,2026-12-22
+Southern Indiana,OVC,100.0,109.5,69.8,2026-12-22
 SE Louisiana,Southland,104.3,113.9,68.0,2026-12-22
-East Texas A&M,Southland,104.7,114.6,69.2,2026-12-22
 Omaha,Summit,99.5,109.4,70.1,2026-12-22
+East Texas A&M,Southland,104.7,114.6,69.2,2026-12-22
 Winthrop,Big South,109.3,119.3,76.0,2026-12-22
 Lindenwood,OVC,97.2,107.3,71.8,2026-12-22
 East Carolina,American,100.8,111.1,68.7,2026-12-22
-Lipscomb,ASUN,105.5,115.8,71.9,2026-12-22
+Troy,Sun Belt,106.5,116.9,65.7,2026-12-22
 Eastern Kentucky,UAC,102.5,113.0,74.6,2026-12-22
-Troy,Sun Belt,106.4,116.9,65.7,2026-12-22
-Brown,Ivy,99.7,110.2,68.0,2026-12-22
 Fresno State,Pac-12,106.1,116.6,60.1,2026-12-22
-North Alabama,UAC,104.6,115.2,71.6,2026-12-22
+Lipscomb,ASUN,105.5,115.9,71.9,2026-12-22
+Brown,Ivy,99.7,110.2,68.0,2026-12-22
 Lehigh,Patriot,101.8,112.4,69.4,2026-12-22
 Manhattan,Metro,102.4,113.1,68.2,2026-12-22
+Southern Miss,Sun Belt,103.0,113.8,71.8,2026-12-22
 Morehead State,OVC,105.2,116.0,67.7,2026-12-22
 Idaho State,Big Sky,103.0,113.8,70.0,2026-12-22
-Southern Miss,Sun Belt,103.0,113.8,71.8,2026-12-22
+North Alabama,UAC,104.5,115.4,71.6,2026-12-22
 Jacksonville,ASUN,105.3,116.3,68.9,2026-12-22
+Indiana State,MVC,100.9,111.9,68.0,2026-12-22
 New Hampshire,Am. East,94.0,105.1,67.2,2026-12-22
-Indiana State,MVC,100.9,112.0,68.0,2026-12-22
 Le Moyne,NEC,98.8,110.1,68.6,2026-12-22
-South Alabama,Sun Belt,105.4,116.8,56.0,2026-12-22
 Long Island University,NEC,97.8,109.2,69.8,2026-12-22
+South Alabama,Sun Belt,105.4,116.8,56.0,2026-12-22
 Northern Kentucky,Horizon,99.4,110.9,71.5,2026-12-22
 Mercyhurst,NEC,98.9,110.4,65.8,2026-12-22
 Ball State,MAC,98.1,109.7,67.9,2026-12-22
 Northern Colorado,Big Sky,102.5,114.3,71.2,2026-12-22
-Alabama A&M,SWAC,102.2,114.1,69.1,2026-12-22
-UNC Asheville,Big South,101.7,113.7,70.2,2026-12-22
+UNC Asheville,Big South,101.6,113.7,70.2,2026-12-22
 Bucknell,Patriot,99.7,111.8,67.9,2026-12-22
 Stonehill,NEC,97.4,109.7,69.6,2026-12-22
 UC San Diego,Big West,108.0,120.4,70.1,2026-12-22
 West Georgia,UAC,101.1,113.7,73.9,2026-12-22
-UTSA,American,102.9,116.0,69.7,2026-12-22
 UL Monroe,Sun Belt,100.4,113.5,70.2,2026-12-22
 Delaware State,MEAC,99.6,112.6,67.5,2026-12-22
-Stetson,ASUN,106.4,119.7,69.1,2026-12-22
+UTSA,American,102.9,116.0,69.7,2026-12-22
+Stetson,ASUN,106.4,119.6,69.1,2026-12-22
 Oakland,Horizon,107.0,120.3,67.7,2026-12-22
 Western Illinois,OVC,98.0,111.4,67.2,2026-12-22
-Southeast Missouri State,OVC,104.3,117.7,70.6,2026-12-22
+Southeast Missouri State,OVC,104.2,117.7,70.6,2026-12-22
 South Carolina State,MEAC,95.5,109.0,70.7,2026-12-22
 Marist,Metro,93.1,106.9,64.3,2026-12-22
 The Citadel,SoCon,99.8,113.8,69.4,2026-12-22
 New Orleans,Southland,101.7,115.9,70.6,2026-12-22
 Army,Patriot,99.1,113.5,66.0,2026-12-22
-West Florida,ASUN,102.6,117.3,68.6,2026-12-22
+California Baptist,Big West,102.5,117.2,66.8,2026-12-22
 Wagner,NEC,94.0,108.6,66.7,2026-12-22
 Weber State,Big Sky,103.1,117.8,74.5,2026-12-22
-California Baptist,Big West,102.5,117.2,66.8,2026-12-22
-Saint Peter's,Metro,94.4,109.2,62.8,2026-12-22
 Bradley,MVC,94.3,109.0,63.9,2026-12-22
-Chicago State,NEC,100.9,115.8,65.3,2026-12-22
+Saint Peter's,Metro,94.4,109.2,62.8,2026-12-22
+Sacred Heart,Metro,106.9,121.8,69.2,2026-12-22
+West Florida,ASUN,102.5,117.5,68.6,2026-12-22
+Chicago State,NEC,100.9,115.7,65.3,2026-12-22
+Alabama A&M,SWAC,99.9,114.9,69.1,2026-12-22
 Prairie View A&M,SWAC,99.4,114.4,70.3,2026-12-22
-Sacred Heart,Metro,106.9,121.9,69.2,2026-12-22
+Missouri State,CUSA,96.0,111.0,67.5,2026-12-22
 Southern,SWAC,102.6,117.7,72.3,2026-12-22
 Southern Utah,Big Sky,100.5,115.5,72.2,2026-12-22
-Missouri State,CUSA,96.0,111.0,67.5,2026-12-22
 Niagara,Metro,100.5,115.7,69.3,2026-12-22
 South Carolina Upstate,Big South,97.6,112.8,69.4,2026-12-22
-UMBC,Am. East,92.6,108.0,70.7,2026-12-22
 Purdue Fort Wayne,Horizon,102.2,117.6,67.1,2026-12-22
+UMBC,Am. East,92.6,108.0,70.7,2026-12-22
 Jackson State,SWAC,95.8,111.3,71.5,2026-12-22
 Hampton,CAA,94.8,110.6,67.6,2026-12-22
-Incarnate Word,Southland,95.2,111.1,68.6,2026-12-22
 Quinnipiac,Metro,100.4,116.3,66.6,2026-12-22
+Incarnate Word,Southland,95.2,111.1,68.6,2026-12-22
 Nicholls,Southland,95.4,111.4,70.0,2026-12-22
-Gardner-Webb,Big South,99.5,115.6,67.6,2026-12-22
 Maine,Am. East,94.7,110.8,68.1,2026-12-22
+Gardner-Webb,Big South,99.5,115.5,67.6,2026-12-22
 UAlbany,Am. East,97.1,113.3,69.9,2026-12-22
 Mississippi Valley State,SWAC,97.5,114.0,67.8,2026-12-22
 Central Connecticut,NEC,94.9,111.5,64.2,2026-12-22
 North Carolina Central,MEAC,95.5,112.3,69.5,2026-12-22
 Texas Southern,SWAC,96.9,113.7,74.8,2026-12-22
-Cleveland State,Horizon,100.4,117.4,68.5,2026-12-22
+Cleveland State,Horizon,100.3,117.6,68.5,2026-12-22
 New Haven,NEC,91.8,109.9,66.7,2026-12-22
-Norfolk State,MEAC,98.3,116.6,69.3,2026-12-22
+Norfolk State,MEAC,98.4,116.6,69.3,2026-12-22
 Navy,Patriot,95.9,114.5,65.1,2026-12-22
 Robert Morris,Horizon,92.0,110.8,66.5,2026-12-22
 Holy Cross,Patriot,93.6,112.4,71.5,2026-12-22
