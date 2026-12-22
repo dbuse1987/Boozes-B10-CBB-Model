@@ -1,33 +1,38 @@
 import datetime
-import io
+import os
 import sys
 import pandas as pd
 import requests
 
-URL = "https://barttorvik.com/2027_team_results.csv"  # 2026-27 season
+API = "https://api.collegebasketballdata.com"
+SEASON = 2027  # 2026-27
+TEAMS = ["Illinois", "Indiana", "Iowa", "Maryland", "Michigan", "Michigan State",
+         "Minnesota", "Nebraska", "Northwestern", "Ohio State", "Oregon", "Penn State",
+         "Purdue", "Rutgers", "UCLA", "USC", "Washington", "Wisconsin"]
+key = os.environ.get("CBBD_API_KEY", "").strip()
+if not key:
+    sys.exit("CBBD_API_KEY secret is missing.")
 
-r = requests.get(URL, timeout=60, headers={"User-Agent": "big-ten-predictor (personal project)"})
-r.raise_for_status()
-if r.text.lstrip().startswith("<"):
-    sys.exit("Got a web page instead of a CSV (the site may be blocking automated requests).")
+def get(path):
+    r = requests.get(API + path, params={"season": SEASON},
+                     headers={"Authorization": f"Bearer {key}"}, timeout=60)
+    r.raise_for_status()
+    return {row["team"]: row for row in r.json()}
 
-df = pd.read_csv(io.StringIO(r.text), index_col=False)
-df.columns = [c.strip().lower() for c in df.columns]
-tempo = next((c for c in ("adjt", "adj. t.", "adj_t", "adjtempo") if c in df.columns), None)
-missing = [c for c in ("team", "conf", "adjoe", "adjde") if c not in df.columns]
-if missing or tempo is None:
-    sys.exit(f"Column names differ from expected. Found: {list(df.columns)}")
-
-big = df[df["conf"] == "B10"][["team", "adjoe", "adjde", tempo]].copy()
-big.columns = ["team", "adj_off", "adj_def", "tempo"]
-ok = (
-    len(big) == 18
-    and big[["adj_off", "adj_def"]].apply(lambda s: s.between(60, 160)).all().all()
-    and big["tempo"].between(50, 90).all()
-)
-if not ok:
-    sys.exit("Data looks wrong, so teams.csv was left unchanged:\n" + big.to_string())
-
-big["updated"] = datetime.date.today().isoformat()
-big.to_csv("teams.csv", index=False)
+ratings = get("/ratings/adjusted")
+stats = get("/stats/team/season")
+rows, problems = [], []
+today = datetime.date.today().isoformat()
+for team in TEAMS:
+    try:
+        rows.append({"team": team,
+                     "adj_off": float(ratings[team]["offensiveRating"]),
+                     "adj_def": float(ratings[team]["defensiveRating"]),
+                     "tempo": float(stats[team]["pace"]),
+                     "updated": today})
+    except (KeyError, TypeError) as e:
+        problems.append(f"{team}: missing {e}")
+if problems:
+    sys.exit("teams.csv left unchanged:\n" + "\n".join(problems))
+pd.DataFrame(rows).to_csv("teams.csv", index=False)
 print("Saved 18 teams")
