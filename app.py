@@ -37,4 +37,4 @@ table.columns = ["Team", "Net", "Offense", "Defense", "Tempo"]
 table.index = range(1, len(table) + 1)
 st.dataframe(table.round(1))
 if "updated" in data and data["updated"].notna().any():
-    st.caption(f"Stats from Bart Torvik, updated {data['updated'].dropna().iloc[0]}")
+    st.caption(f"Stats from CollegeBasketballData.com, updated {data['updated'].dropna().iloc[0]}")
