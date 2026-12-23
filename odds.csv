@@ -1,15 +1,15 @@
 home,away,start,source,kind,spread,total
-Wagner,NJIT,2026-12-23T18:00:00Z,BetOnline.ag,book,-5.5,131.0
+Wagner,NJIT,2026-12-23T18:00:00Z,BetOnline.ag,book,-5.5,132.0
 Wagner,NJIT,2026-12-23T18:00:00Z,Kalshi,market,-6.5,133.5
-Wagner,NJIT,2026-12-23T18:00:00Z,Polymarket,market,-5.5,132.5
-Wagner,NJIT,2026-12-23T18:00:00Z,Novig,market,-5.5,108.5
+Wagner,NJIT,2026-12-23T18:00:00Z,Polymarket,market,-4.5,131.5
+Wagner,NJIT,2026-12-23T18:00:00Z,Novig,market,-4.5,131.5
 Wagner,NJIT,2026-12-23T18:00:00Z,LowVig.ag,book,-5.5,132.0
 Wagner,NJIT,2026-12-23T18:00:00Z,FanDuel,book,-5.5,131.5
 Wagner,NJIT,2026-12-23T18:00:00Z,ProphetX,market,-5.5,130.5
 Wagner,NJIT,2026-12-23T18:00:00Z,DraftKings,book,-5.5,131.5
 Wagner,NJIT,2026-12-23T18:00:00Z,BetRivers,book,-5.5,130.5
 Wagner,NJIT,2026-12-23T18:00:00Z,BetMGM,book,-5.5,131.5
-Wagner,NJIT,2026-12-23T18:00:00Z,BetOpenly,market,-5.5,131.5
+Wagner,NJIT,2026-12-23T18:00:00Z,BetOpenly,market,-5.0,131.5
 Wagner,NJIT,2026-12-23T18:00:00Z,Bovada,book,-5.0,131.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,BetOnline.ag,book,6.0,150.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,Kalshi,market,7.5,149.5
@@ -19,16 +19,16 @@ Robert Morris,Ohio,2026-12-23T19:00:00Z,LowVig.ag,book,6.0,150.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,FanDuel,book,6.5,149.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,ProphetX,market,6.5,149.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,DraftKings,book,6.5,149.5
-Robert Morris,Ohio,2026-12-23T19:00:00Z,BetRivers,book,6.5,149.5
+Robert Morris,Ohio,2026-12-23T19:00:00Z,BetRivers,book,6.5,150.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,BetMGM,book,6.5,149.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,BetUS,book,6.0,150.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,Bovada,book,6.5,149.5
 Robert Morris,Ohio,2026-12-23T19:00:00Z,MyBookie.ag,book,6.0,150.0
 Robert Morris,Ohio,2026-12-23T19:00:00Z,BetOpenly,market,6.5,150.5
 UConn,Georgetown,2026-12-23T20:00:00Z,FanDuel,book,-12.5,145.5
-UConn,Georgetown,2026-12-23T20:00:00Z,Novig,market,-12.5,145.5
+UConn,Georgetown,2026-12-23T20:00:00Z,Novig,market,-13.5,144.5
 UConn,Georgetown,2026-12-23T20:00:00Z,Kalshi,market,-13.5,144.5
-UConn,Georgetown,2026-12-23T20:00:00Z,Polymarket,market,-13.5,145.5
+UConn,Georgetown,2026-12-23T20:00:00Z,Polymarket,market,-13.5,144.5
 UConn,Georgetown,2026-12-23T20:00:00Z,DraftKings,book,-13.5,145.5
 UConn,Georgetown,2026-12-23T20:00:00Z,LowVig.ag,book,-13.0,146.0
 UConn,Georgetown,2026-12-23T20:00:00Z,BetOnline.ag,book,-13.0,146.0
@@ -37,7 +37,7 @@ UConn,Georgetown,2026-12-23T20:00:00Z,BetRivers,book,-12.5,145.5
 UConn,Georgetown,2026-12-23T20:00:00Z,BetMGM,book,-13.5,145.5
 UConn,Georgetown,2026-12-23T20:00:00Z,BetUS,book,-13.5,146.0
 UConn,Georgetown,2026-12-23T20:00:00Z,BetOpenly,market,-13.0,145.0
-UConn,Georgetown,2026-12-23T20:00:00Z,Bovada,book,-13.5,145.5
+UConn,Georgetown,2026-12-23T20:00:00Z,Bovada,book,-13.5,145.0
 UConn,Georgetown,2026-12-23T20:00:00Z,MyBookie.ag,book,-13.5,146.0
 Boise State,New Mexico,2026-12-23T20:30:00Z,FanDuel,book,3.5,163.5
 Boise State,New Mexico,2026-12-23T20:30:00Z,Kalshi,market,4.5,164.5

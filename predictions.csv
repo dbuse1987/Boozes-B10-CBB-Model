@@ -62,7 +62,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376162,2026-12-23T03:00:00.000Z,Cal State Northridge,North Dakota State,False,8.0,169.1,,,16.0,164.0,,
 376117,2026-12-23T04:59:00.000Z,Hawai'i,Alabama State,False,15.1,139.3,,,12.0,146.0,,
 376166,2026-12-23T18:00:00.000Z,Wagner,NJIT,False,1.8,135.7,5.5,131.5,,,6.4,127.5
-378287,2026-12-23T19:00:00.000Z,Robert Morris,Ohio,False,-6.6,142.7,-6.5,149.5,,,-9.4,136.9
+378287,2026-12-23T19:00:00.000Z,Robert Morris,Ohio,False,-6.6,142.7,-6.5,150.0,,,-9.4,136.9
 376168,2026-12-23T20:00:00.000Z,UConn,Georgetown,False,16.8,154.3,13.5,145.5,,,14.8,157.5
 378286,2026-12-23T20:30:00.000Z,Boise State,New Mexico,True,-3.6,162.8,-3.5,163.5,,,-0.7,164.4
 376171,2026-12-23T23:00:00.000Z,Oregon State,Santa Clara,True,3.6,165.6,2.5,167.5,,,3.2,166.5
