@@ -1,5 +1,6 @@
 import datetime as dt
 import os
+import re
 import pandas as pd
 import requests
 from model import predict, OFF_K, DEF_K
@@ -59,10 +60,12 @@ games = pd.DataFrame(found.values())
 games.to_csv("games.csv", index=False)
 
 # Lines: sportsbooks (us) and prediction markets (us_ex)
-def school(name):  # "Purdue Boilermakers" -> "Purdue"
+def school(name):  # "Oregon St Beavers" -> "Oregon State"
+    name = re.sub(r"(?<= )St\.?(?= |$)", "State", name)  # leaves "St. John's" alone
     hits = [t for t in T.index if name == t or name.startswith(t + " ")]
     return max(hits, key=len) if hits else None
 
+pairs = set(zip(games.home, games.away))
 odds = []
 if ODDS_KEY:
     r = requests.get("https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds", timeout=60,
@@ -70,8 +73,11 @@ if ODDS_KEY:
                              "markets": "spreads,totals", "oddsFormat": "american"})
     if r.ok:
         for e in r.json():
-            home, away = school(e["home_team"]), school(e["away_team"])
-            if not (home and away):
+            home_name = e["home_team"]
+            home, away = school(home_name), school(e["away_team"])
+            if (home, away) not in pairs and (away, home) in pairs:  # sources disagree on home team
+                home, away, home_name = away, home, e["away_team"]
+            if (home, away) not in pairs:
                 print("No team match:", e["away_team"], "at", e["home_team"])
                 continue
             for b in e["bookmakers"]:
@@ -79,7 +85,7 @@ if ODDS_KEY:
                        "kind": "market" if b["key"] in ("kalshi", "polymarket", "novig", "prophetx", "betopenly") else "book"}
                 for m in b["markets"]:
                     for o in m["outcomes"]:
-                        if m["key"] == "spreads" and o["name"] == e["home_team"]:
+                        if m["key"] == "spreads" and o["name"] == home_name:
                             row["spread"] = o["point"]
                         if m["key"] == "totals" and o["name"] == "Over":
                             row["total"] = o["point"]
