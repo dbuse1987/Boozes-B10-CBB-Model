@@ -7,7 +7,7 @@ st.title("College basketball predictor")
 teams = pd.read_csv("teams.csv").set_index("team")
 games, odds = pd.read_csv("games.csv"), pd.read_csv("odds.csv")
 confs = sorted(teams.conference.unique())
-chosen = st.multiselect("Conferences", confs, default=[c for c in confs if c in ("Big Ten", "B1G")]) or confs
+chosen = st.multiselect("Conferences", confs, default=confs) or confs
 pool = sorted(teams[teams.conference.isin(chosen)].index)
 weight = st.slider("Head-to-head weight", 0.0, 0.5, H2H_WEIGHT, 0.05)
 
