@@ -31,14 +31,34 @@ when = pd.to_datetime(games.start, utc=True)
 now = pd.Timestamp.now(tz="UTC")
 up = games[(when > now) & (when < now + pd.Timedelta(days=days))
            & (games.home.isin(pool) | games.away.isin(pool))].sort_values("start")
+spread_min = st.slider("Spread edge threshold (points)", 2.5, 8.0, 3.5, 0.5)
+total_min = st.slider("Total edge threshold (points)", 2.5, 8.0, 5.0, 0.5)
+only_flagged = st.checkbox("Show only flagged games")
 rows, info = [], []
 for g in up.itertuples():
     date = pd.Timestamp(g.start).tz_convert("America/New_York").strftime("%a %b %d")
-    rows.append({"Spread pick": None, "Total pick": None, "Date": date, **row(g.home, g.away, g.neutral, g.start)})
+    m, t, _ = predict(teams, games, g.home, g.away, g.neutral, weight, start=g.start)
+    x = odds[(odds.home == g.home) & (odds.away == g.away) & (odds.kind == "book")]
+    se, te = m + x.spread.median(), t - x.total.median()  # NaN when there is no line
+    spread_hit, total_hit = abs(se) >= spread_min, abs(te) >= total_min
+    if only_flagged and not (spread_hit or total_hit):
+        continue
+    rows.append({"Spread pick": None, "Total pick": None,
+                 "Spread edge": "-" if pd.isna(se) else f"{'Home' if se > 0 else 'Away'} {abs(se):.1f}",
+                 "Total edge": "-" if pd.isna(te) else f"{'Over' if te > 0 else 'Under'} {abs(te):.1f}",
+                 "Date": date, **row(g.home, g.away, g.neutral, g.start)})
     info.append(g)
 table = pd.DataFrame(rows)
+
+def highlight(col):
+    limit = spread_min if col.name == "Spread edge" else total_min
+    return ["background-color: #ffd54f; color: black" if v != "-" and float(v.split()[1]) >= limit else ""
+            for v in col]
+
+styled = table.style.apply(highlight, subset=["Spread edge", "Total edge"]) if rows else table
 edited = st.data_editor(
-    table, hide_index=True, key=f"picks_{days}_{'_'.join(chosen)}",
+    styled, hide_index=True,
+    key=f"picks_{days}_{'_'.join(chosen)}_{'_'.join(str(g.id) for g in info)}",
     disabled=[c for c in table.columns if c not in ("Spread pick", "Total pick")],
     column_config={"Spread pick": st.column_config.SelectboxColumn(options=["Home", "Away"]),
                    "Total pick": st.column_config.SelectboxColumn(options=["Over", "Under"])})
