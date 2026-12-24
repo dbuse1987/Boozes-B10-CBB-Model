@@ -99,22 +99,44 @@ st.dataframe(rank.sort_values("net", ascending=False)[["conference", "net", "adj
 
 st.subheader("Model track record")
 done = pd.read_csv("predictions.csv").dropna(subset=["actual"])
+
+def summary(name, x, pred, line, actual):
+    edge, result = x[pred] - x[line], x[actual] - x[line]
+    wins, losses = int((edge * result > 0).sum()), int((edge * result < 0).sum())
+    pushes = int(((result == 0) & (edge != 0)).sum())
+    gap = "-"
+    if len(x):
+        diff = (x[pred] - x[actual]).abs().mean() - (x[line] - x[actual]).abs().mean()
+        gap = "Even" if abs(diff) < 0.05 else f"{'Book' if diff > 0 else 'Model'} by {abs(diff):.1f}"
+    return {"Edge": name, "Games": len(x), "W-L-P": f"{wins}-{losses}-{pushes}",
+            "Win %": f"{wins / (wins + losses):.0%}" if wins + losses else "-",
+            "Units": f"{wins * 100 / 110 - losses:+.1f}", "Miss gap": gap}
+
+def show(rows):
+    st.dataframe(pd.DataFrame(rows), hide_index=True)
+
+def section(pred, line, actual, limit):
+    v = done.dropna(subset=[pred, line, actual])
+    size = (v[pred] - v[line]).abs().round(1)
+    st.write("**All graded games with a line**")
+    show([summary("All", v, pred, line, actual)])
+    st.write(f"**Flagged games ({limit}+)**")
+    show([summary(f"{limit}+", v[size >= limit], pred, line, actual)])
+    st.write("**By edge size**")
+    groups = [("Under 2.5", size < 2.5), ("2.5 to 3.4", (size >= 2.5) & (size < 3.5)),
+              ("3.5 to 4.9", (size >= 3.5) & (size < 5)), ("5 and up", size >= 5)]
+    show([summary(n, v[m], pred, line, actual) for n, m in groups])
+    st.caption("Units: 1 unit risked per pick at -110. Miss gap: who was closer to the final, and by how many points.")
+
 if done.empty:
     st.info("No graded picks yet.")
 else:
-    st.write(f"{len(done)} games, winners picked: {(done.pred * done.actual > 0).mean():.0%}")
-    st.write(f"Average margin miss: {(done.pred - done.actual).abs().mean():.1f}")
-    both = done.dropna(subset=["pred_old"]) if "pred_old" in done else done.iloc[0:0]
-    if len(both):
-        st.write(f"New vs old model, {len(both)} games (lower miss is better)")
-        st.write(f"Spread: {(both.pred - both.actual).abs().mean():.2f} vs {(both.pred_old - both.actual).abs().mean():.2f}")
-        st.write(f"Total: {(both.pred_total - both.actual_total).abs().mean():.2f} vs {(both.pred_total_old - both.actual_total).abs().mean():.2f}")
-    v = done.dropna(subset=["line_margin"])
-    edge, result = v.pred - v.line_margin, v.actual - v.line_margin
-    graded = (edge != 0) & (result != 0)
-    if graded.any():
-        st.write(f"Against the spread: {(edge[graded] * result[graded] > 0).mean():.0%} of {graded.sum()}")
-        st.write(f"Book's margin miss on those games: {(v.line_margin - v.actual).abs().mean():.1f}")
+    spreads, totals = st.tabs(["Spreads", "Totals"])
+    with spreads:
+        st.write(f"Winners picked straight up: {(done.pred * done.actual > 0).mean():.0%} of {len(done)}")
+        section("pred", "line_margin", "actual", spread_min)
+    with totals:
+        section("pred_total", "line_total", "actual_total", total_min)
 
 st.subheader("My track record")
 mine, _ = picks.load()
@@ -122,6 +144,7 @@ if mine.empty:
     st.info("No saved picks yet.")
 else:
     mine = picks.grade(mine, games)
-    n = mine.result.value_counts()
-    st.write(f"Wins {n.get('Win', 0)}, losses {n.get('Loss', 0)}, pushes {n.get('Push', 0)}, pending {n.get('Pending', 0)}")
+    for kind in ("Spread", "Total"):
+        n = mine[mine.type == kind].result.value_counts()
+        st.write(f"{kind}s: {n.get('Win', 0)} wins, {n.get('Loss', 0)} losses, {n.get('Push', 0)} pushes, {n.get('Pending', 0)} pending")
     st.dataframe(mine.sort_values("start", ascending=False)[["game", "type", "pick", "result"]], hide_index=True)
