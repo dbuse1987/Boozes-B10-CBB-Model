@@ -571,7 +571,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376481,2027-01-09T00:00:00.000Z,Fairleigh Dickinson,Chicago State,False,5.7,143.1,,,,,6.7,142.7
 376482,2027-01-09T00:00:00.000Z,Le Moyne,Central Connecticut,False,4.4,138.4,,,,,6.1,132.7
 376477,2027-01-09T01:00:00.000Z,Michigan,Purdue,False,7.6,157.6,,,,,2.0,157.5
-376474,2027-01-09T01:00:00.000Z,Valparaiso,UIC,False,3.8,145.3,,,,,1.9,144.5
+376474,2027-01-09T02:00:00.000Z,Valparaiso,UIC,False,3.8,145.3,,,,,1.9,144.5
 376475,2027-01-09T01:00:00.000Z,Belmont,Illinois State,False,-2.9,144.7,,,,,-1.2,143.1
 373480,2027-01-09T02:00:00.000Z,Nevada,Hawai'i,False,12.7,146.7,,,,,13.3,144.0
 378366,2027-01-09T02:00:00.000Z,Wichita State,UAB,False,11.8,156.7,,,,,16.4,156.8
