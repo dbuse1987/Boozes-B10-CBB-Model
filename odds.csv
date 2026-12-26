@@ -1,10 +1,16 @@
 home,away,start,source,kind,spread,total
 Clemson,Virginia,2026-12-29T17:00:00Z,DraftKings,book,10.5,140.5
 Clemson,Virginia,2026-12-29T17:00:00Z,BetRivers,book,10.5,140.5
-Clemson,Virginia,2026-12-29T17:00:00Z,Kalshi,market,10.5,139.5
+Clemson,Virginia,2026-12-29T17:00:00Z,Kalshi,market,10.5,140.5
+Clemson,Virginia,2026-12-29T17:00:00Z,ProphetX,market,10.5,140.5
 Florida State,Syracuse,2026-12-29T23:00:00Z,DraftKings,book,-1.5,160.5
 Florida State,Syracuse,2026-12-29T23:00:00Z,BetRivers,book,-1.5,160.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,Kalshi,market,-1.5,159.5
+Florida State,Syracuse,2026-12-29T23:00:00Z,ProphetX,market,-1.5,160.5
 Miami,NC State,2026-12-30T01:00:00Z,DraftKings,book,-10.5,156.5
 Miami,NC State,2026-12-30T01:00:00Z,BetRivers,book,-10.5,156.5
+Miami,NC State,2026-12-30T01:00:00Z,ProphetX,market,-10.5,156.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,DraftKings,book,-9.5,148.5
 UCLA,San Diego State,2026-12-30T03:00:00Z,BetRivers,book,-9.5,148.5
+UCLA,San Diego State,2026-12-30T03:00:00Z,Kalshi,market,-9.5,148.5
+UCLA,San Diego State,2026-12-30T03:00:00Z,ProphetX,market,-9.5,148.5

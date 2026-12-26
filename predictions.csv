@@ -216,10 +216,10 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 376268,2027-01-01T01:00:00.000Z,Gonzaga,Cornell,False,24.8,161.1,,,,,18.4,157.6
 378324,2027-01-01T01:00:00.000Z,Wichita State,North Texas,False,10.1,149.7,,,,,12.5,146.0
 373332,2027-01-01T01:30:00.000Z,Southern Indiana,Tennessee State,False,-7.5,151.6,,,,,-5.6,145.2
-373311,2027-01-01T02:00:00.000Z,Montana State,Portland State,False,4.3,155.8,,,,,5.5,153.4
+373311,2026-12-31T21:00:00.000Z,Montana State,Portland State,False,4.3,155.8,,,,,5.5,153.4
 376282,2027-01-01T02:00:00.000Z,California Baptist,UC Santa Barbara,False,-6.6,149.2,,,,,-13.8,144.1
-376283,2027-01-01T02:00:00.000Z,Long Beach State,UC Irvine,False,-5.2,149.6,,,,,-5.8,152.4
-373313,2027-01-01T02:00:00.000Z,Idaho,Utah Tech,False,8.0,163.5,,,,,5.8,162.3
+376283,2026-12-31T23:00:00.000Z,Long Beach State,UC Irvine,False,-5.2,149.6,,,,,-5.8,152.4
+373313,2027-01-01T01:00:00.000Z,Idaho,Utah Tech,False,8.0,163.5,,,,,5.8,162.3
 376285,2027-01-01T19:00:00.000Z,South Carolina Upstate,UNC Asheville,False,4.3,147.0,,,,,0.7,146.3
 376293,2027-01-01T19:00:00.000Z,Winthrop,Gardner-Webb,False,4.9,163.8,,,,,7.0,163.1
 376294,2027-01-01T19:00:00.000Z,Marist,Canisius,False,12.9,135.7,,,,,12.0,129.7
@@ -673,7 +673,7 @@ id,start,home,away,neutral,pred,pred_total,line_margin,line_total,actual,actual_
 373476,2027-01-09T21:30:00.000Z,Southeast Missouri State,Western Illinois,False,5.6,150.8,,,,,2.9,148.4
 373481,2027-01-09T21:30:00.000Z,Grand Canyon,Wyoming,False,4.9,157.8,,,,,6.1,152.1
 378376,2027-01-09T21:30:00.000Z,Saint Joseph's,George Mason,False,-1.4,138.1,,,,,0.5,133.7
-373518,2027-01-09T21:30:00.000Z,Tennessee State,SIU Edwardsville,False,10.6,142.3,,,,,11.3,137.2
+373518,2027-01-09T20:30:00.000Z,Tennessee State,SIU Edwardsville,False,10.6,142.3,,,,,11.3,137.2
 376554,2027-01-09T21:30:00.000Z,SE Louisiana,McNeese,False,-2.6,151.8,,,,,-7.8,152.1
 373475,2027-01-09T21:30:00.000Z,UT Martin,Southern Indiana,False,10.5,150.4,,,,,11.7,148.4
 373467,2027-01-09T21:30:00.000Z,Troy,Georgia Southern,False,1.5,160.2,,,,,2.1,154.4
